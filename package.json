@@ -1,6 +1,7 @@
 {
 	"name": "class-01-example",
 	"version": "0.1.0",
+	"license": "MIT",
 	"private": true,
 	"dependencies": {
 		"react": "^16.7.0",
